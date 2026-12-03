@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:27 IST",
+  "updated_at": "2026-12-03 16:48 IST",
   "summary": {
     "stocks": {
       "invested": 1385181.36,
@@ -9,21 +9,45 @@
       "today_pnl": -6582.69,
       "today_pnl_pct": -0.35
     },
-    "etf_sgb": {
-      "invested": 466834.55,
-      "current": 469770.05,
-      "pnl": 2935.5,
-      "pnl_pct": 0.63,
-      "today_pnl": 3592.15,
-      "today_pnl_pct": 0.77
-    },
     "mf": {
       "invested": 1453428.94,
-      "current": 1709866.68,
-      "pnl": 256437.75,
-      "pnl_pct": 17.64,
-      "today_pnl": -11386.56,
+      "current": 1740683.3,
+      "pnl": 287254.36,
+      "pnl_pct": 19.76,
+      "today_pnl": -11544.79,
       "today_pnl_pct": -0.66
+    },
+    "etf_sgb": {
+      "invested": 466834.55,
+      "current": 512257.45,
+      "pnl": 45422.9,
+      "pnl_pct": 9.73,
+      "today_pnl": 2645.95,
+      "today_pnl_pct": 0.52
+    },
+    "nps_epf_ppf": {
+      "invested": 654451.8,
+      "current": 1009564.64,
+      "pnl": 355112.84,
+      "pnl_pct": 54.26,
+      "today_pnl": 0.0,
+      "today_pnl_pct": 0.0
+    },
+    "other": {
+      "invested": 1617750.0,
+      "current": 1804466.0,
+      "pnl": 186716.0,
+      "pnl_pct": 11.54,
+      "today_pnl": 0.0,
+      "today_pnl_pct": 0.0
+    },
+    "total": {
+      "invested": 5577646.65,
+      "current": 6923714.2,
+      "pnl": 1346067.55,
+      "pnl_pct": 24.13,
+      "today_pnl": -15481.53,
+      "today_pnl_pct": -0.22
     }
   },
   "quotes": {
@@ -401,37 +425,47 @@
       "MAFANG": {
         "ltp": 246.99000549316406,
         "prev_close": 245.77000427246094
+      },
+      "SGBAUG28V": {
+        "ltp": 12228.34,
+        "prev_close": 12061.96,
+        "source": "goldbees_proxy"
+      },
+      "SGBJAN29IX": {
+        "ltp": 12228.34,
+        "prev_close": 12061.96,
+        "source": "goldbees_proxy"
+      },
+      "MFL091126D": {
+        "ltp": 920.0,
+        "prev_close": 1007.0,
+        "source": "bse"
       }
     },
     "mf": {
+      "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN": {
+        "ltp": 96.5098,
+        "prev_close": 97.4443,
+        "nav_date": "02-12-2026"
+      },
+      "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 203.84,
+        "prev_close": 204.53,
+        "nav_date": "02-12-2026"
+      },
+      "UTI NIFTY 50 INDEX FUND - DIRECT PLAN": {
+        "ltp": 180.8462,
+        "prev_close": 182.42,
+        "nav_date": "02-12-2026"
+      },
       "AXIS ELSS TAX SAVER FUND - DIRECT PLAN": {
         "ltp": 118.2764,
         "prev_close": 119.1551,
         "nav_date": "02-12-2026"
       },
       "CANARA ROBECO ELSS - TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 313.33,
-        "prev_close": 314.86,
-        "nav_date": "02-12-2026"
-      },
-      "QUANT ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 469.1772,
-        "prev_close": 471.2974,
-        "nav_date": "02-12-2026"
-      },
-      "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN": {
-        "ltp": 122.4803,
-        "prev_close": 123.4065,
-        "nav_date": "02-12-2026"
-      },
-      "KOTAK ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 165.97,
-        "prev_close": 167.409,
-        "nav_date": "02-12-2026"
-      },
-      "UTI NIFTY 50 INDEX FUND - DIRECT PLAN": {
-        "ltp": 180.8462,
-        "prev_close": 182.42,
+        "ltp": 214.16,
+        "prev_close": 215.58,
         "nav_date": "02-12-2026"
       },
       "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN": {
@@ -444,11 +478,6 @@
         "prev_close": 429.0487,
         "nav_date": "02-12-2026"
       },
-      "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 15.0662,
-        "prev_close": 15.069,
-        "nav_date": "02-12-2026"
-      },
       "MIRAE ASSET ELSS TAX SAVER FUND - DIRECT PLAN": {
         "ltp": 59.927,
         "prev_close": 60.269,
@@ -459,9 +488,19 @@
         "prev_close": 485.4601,
         "nav_date": "02-12-2026"
       },
-      "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN": {
-        "ltp": 96.5098,
-        "prev_close": 97.4443,
+      "KOTAK ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 165.97,
+        "prev_close": 167.409,
+        "nav_date": "02-12-2026"
+      },
+      "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN": {
+        "ltp": 122.4803,
+        "prev_close": 123.4065,
+        "nav_date": "02-12-2026"
+      },
+      "QUANT ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 469.1772,
+        "prev_close": 471.2974,
         "nav_date": "02-12-2026"
       }
     }
