@@ -1,0 +1,901 @@
+{
+  "STOCK": [
+    {
+      "Sector": "BUILDING MATERIALS",
+      "Symbol": "ACC",
+      "Qty": 10,
+      "Price": 1845
+    },
+    {
+      "Sector": "AUTOMOBILE",
+      "Symbol": "ASHOKLEY",
+      "Qty": 100,
+      "Price": 151.5
+    },
+    {
+      "Sector": "BUILDING MATERIALS",
+      "Symbol": "ASIANPAINT",
+      "Qty": 5,
+      "Price": 2185
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "BAJAJHIND",
+      "Qty": 400,
+      "Price": 22.7854
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "BAJFINANCE",
+      "Qty": 10,
+      "Price": 594
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "BALRAMCHIN",
+      "Qty": 15,
+      "Price": 404
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "BANDHANBNK",
+      "Qty": 50,
+      "Price": 172.5
+    },
+    {
+      "Sector": "TEXTILES",
+      "Symbol": "BASML",
+      "Qty": 500,
+      "Price": 42.97
+    },
+    {
+      "Sector": "DEFENCE",
+      "Symbol": "BEL",
+      "Qty": 50,
+      "Price": 155
+    },
+    {
+      "Sector": "DEFENCE",
+      "Symbol": "BEML",
+      "Qty": 20,
+      "Price": 1317.5
+    },
+    {
+      "Sector": "TELECOM",
+      "Symbol": "BHARTIARTL",
+      "Qty": 20,
+      "Price": 1170.575
+    },
+    {
+      "Sector": "ENGINEERING & CAPITAL GOODS",
+      "Symbol": "BHEL",
+      "Qty": 100,
+      "Price": 48.55
+    },
+    {
+      "Sector": "HEALTHCARE",
+      "Symbol": "BIOCON",
+      "Qty": 10,
+      "Price": 285
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "BSE",
+      "Qty": 30,
+      "Price": 297.7333
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "CANBK",
+      "Qty": 200,
+      "Price": 114
+    },
+    {
+      "Sector": "ENGINEERING & CAPITAL GOODS",
+      "Symbol": "CASTROLIND",
+      "Qty": 30,
+      "Price": 203
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "CDSL",
+      "Qty": 20,
+      "Price": 730.55
+    },
+    {
+      "Sector": "SOFTWARE SERVICES",
+      "Symbol": "CMSINFO",
+      "Qty": 60,
+      "Price": 235.3
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "EMAMILTD",
+      "Qty": 25,
+      "Price": 444
+    },
+    {
+      "Sector": "CHEMICALS",
+      "Symbol": "EPIGRAL",
+      "Qty": 5,
+      "Price": 1070
+    },
+    {
+      "Sector": "AUTOMOBILE",
+      "Symbol": "ESCORTS",
+      "Qty": 10,
+      "Price": 3165
+    },
+    {
+      "Sector": "ENGINEERING & CAPITAL GOODS",
+      "Symbol": "FINPIPE",
+      "Qty": 20,
+      "Price": 229.4
+    },
+    {
+      "Sector": "CHEMICALS",
+      "Symbol": "GAEL",
+      "Qty": 100,
+      "Price": 143
+    },
+    {
+      "Sector": "AVIATION",
+      "Symbol": "GMRAIRPORT",
+      "Qty": 100,
+      "Price": 86.8
+    },
+    {
+      "Sector": "SOFTWARE SERVICES",
+      "Symbol": "HCLTECH",
+      "Qty": 20,
+      "Price": 1281.5
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "HDFCBANK",
+      "Qty": 50,
+      "Price": 733.3524
+    },
+    {
+      "Sector": "ENERGY",
+      "Symbol": "HINDPETRO",
+      "Qty": 30,
+      "Price": 178.7
+    },
+    {
+      "Sector": "ENERGY",
+      "Symbol": "HINDPETRO",
+      "Qty": 45,
+      "Price": 170.6667
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "HUDCO",
+      "Qty": 50,
+      "Price": 63.275
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "IDFCFIRSTB",
+      "Qty": 100,
+      "Price": 55.5
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "IEX",
+      "Qty": 300,
+      "Price": 125.4733
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "INDUSINDBK",
+      "Qty": 25,
+      "Price": 850.2
+    },
+    {
+      "Sector": "TELECOM",
+      "Symbol": "INDUSTOWER",
+      "Qty": 22,
+      "Price": 201
+    },
+    {
+      "Sector": "SOFTWARE SERVICES",
+      "Symbol": "INFY",
+      "Qty": 40,
+      "Price": 1366.62
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "IOB",
+      "Qty": 200,
+      "Price": 42.65
+    },
+    {
+      "Sector": "ENERGY",
+      "Symbol": "IOC",
+      "Qty": 50,
+      "Price": 142
+    },
+    {
+      "Sector": "TOURISM & HOSPITALITY",
+      "Symbol": "IRCTC",
+      "Qty": 70,
+      "Price": 531.7143
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "IRFC",
+      "Qty": 100,
+      "Price": 33.15
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "ITC",
+      "Qty": 100,
+      "Price": 325
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "ITC",
+      "Qty": 200,
+      "Price": 322.84
+    },
+    {
+      "Sector": "TOURISM & HOSPITALITY",
+      "Symbol": "ITCHOTELS",
+      "Qty": 30,
+      "Price": 170.4448
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "J&KBANK",
+      "Qty": 100,
+      "Price": 97.5
+    },
+    {
+      "Sector": "TELECOM",
+      "Symbol": "JPL",
+      "Qty": 12,
+      "Price": 1119
+    },
+    {
+      "Sector": "TELECOM",
+      "Symbol": "JPL",
+      "Qty": 12,
+      "Price": 1119
+    },
+    {
+      "Sector": "CHEMICALS",
+      "Symbol": "KANORICHEM",
+      "Qty": 50,
+      "Price": 141
+    },
+    {
+      "Sector": "BUILDING MATERIALS",
+      "Symbol": "KANSAINER",
+      "Qty": 50,
+      "Price": 329
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "KTKBANK",
+      "Qty": 100,
+      "Price": 64.59
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "LICHSGFIN",
+      "Qty": 20,
+      "Price": 477.6
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "LICI",
+      "Qty": 60,
+      "Price": 426
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "LTF",
+      "Qty": 100,
+      "Price": 87.9
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "MAHABANK",
+      "Qty": 50,
+      "Price": 39.45
+    },
+    {
+      "Sector": "DEFENCE",
+      "Symbol": "MAZDOCK",
+      "Qty": 10,
+      "Price": 2470
+    },
+    {
+      "Sector": "HEALTHCARE",
+      "Symbol": "METROPOLIS",
+      "Qty": 40,
+      "Price": 502.5
+    },
+    {
+      "Sector": "HEALTHCARE",
+      "Symbol": "MOREPENLAB",
+      "Qty": 300,
+      "Price": 67.1267
+    },
+    {
+      "Sector": "AUTO ANCILLARY",
+      "Symbol": "MUNJALSHOW",
+      "Qty": 50,
+      "Price": 162.68
+    },
+    {
+      "Sector": "METALS",
+      "Symbol": "NATIONALUM",
+      "Qty": 100,
+      "Price": 71.2
+    },
+    {
+      "Sector": "REAL ESTATE",
+      "Symbol": "NBCC",
+      "Qty": 300,
+      "Price": 42.3333
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "NIACL",
+      "Qty": 36,
+      "Price": 256.6667
+    },
+    {
+      "Sector": "SOFTWARE SERVICES",
+      "Symbol": "NIITLTD",
+      "Qty": 100,
+      "Price": 101.1
+    },
+    {
+      "Sector": "METALS",
+      "Symbol": "NMDC",
+      "Qty": 200,
+      "Price": 74.0823
+    },
+    {
+      "Sector": "RETAIL",
+      "Symbol": "NYKAA",
+      "Qty": 50,
+      "Price": 176
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "PATANJALI",
+      "Qty": 9,
+      "Price": 583.3333
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "PAYTM",
+      "Qty": 20,
+      "Price": 1049
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "PGHH",
+      "Qty": 4,
+      "Price": 10391.25
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "PNB",
+      "Qty": 500,
+      "Price": 93.64
+    },
+    {
+      "Sector": "ENGINEERING & CAPITAL GOODS",
+      "Symbol": "PRAJIND",
+      "Qty": 100,
+      "Price": 275.5875
+    },
+    {
+      "Sector": "MEDIA & ENTERTAINMENT",
+      "Symbol": "PVRINOX",
+      "Qty": 40,
+      "Price": 1080
+    },
+    {
+      "Sector": "FMCG",
+      "Symbol": "RADICO",
+      "Qty": 10,
+      "Price": 1240.1
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "RECLTD",
+      "Qty": 50,
+      "Price": 294.5
+    },
+    {
+      "Sector": "SOFTWARE SERVICES",
+      "Symbol": "RPSGVENT",
+      "Qty": 20,
+      "Price": 542.05
+    },
+    {
+      "Sector": "METALS",
+      "Symbol": "SAIL",
+      "Qty": 200,
+      "Price": 79.55
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "SAMMAANCAP",
+      "Qty": 50,
+      "Price": 127
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "SBICARD",
+      "Qty": 19,
+      "Price": 755
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "SBIN",
+      "Qty": 50,
+      "Price": 845.8
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "SOUTHBANK",
+      "Qty": 200,
+      "Price": 11.3
+    },
+    {
+      "Sector": "BUILDING MATERIALS",
+      "Symbol": "STARCEMENT",
+      "Qty": 50,
+      "Price": 212
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "STARHEALTH",
+      "Qty": 50,
+      "Price": 539.8
+    },
+    {
+      "Sector": "CHEMICALS",
+      "Symbol": "TATACHEM",
+      "Qty": 30,
+      "Price": 770
+    },
+    {
+      "Sector": "METALS",
+      "Symbol": "TATASTEEL",
+      "Qty": 50,
+      "Price": 155
+    },
+    {
+      "Sector": "METALS",
+      "Symbol": "TATASTEEL",
+      "Qty": 100,
+      "Price": 100
+    },
+    {
+      "Sector": "AUTOMOBILE",
+      "Symbol": "TMCV",
+      "Qty": 40,
+      "Price": 251.733
+    },
+    {
+      "Sector": "AUTOMOBILE",
+      "Symbol": "TMPV",
+      "Qty": 50,
+      "Price": 273.2136
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "UCOBANK",
+      "Qty": 300,
+      "Price": 41.3333
+    },
+    {
+      "Sector": "MEDIA & ENTERTAINMENT",
+      "Symbol": "UFO",
+      "Qty": 100,
+      "Price": 135
+    },
+    {
+      "Sector": "FINANCIAL SERVICES",
+      "Symbol": "UJJIVANSFB",
+      "Qty": 100,
+      "Price": 44.9
+    },
+    {
+      "Sector": "BUILDING MATERIALS",
+      "Symbol": "ULTRACEMCO",
+      "Qty": 1,
+      "Price": 11111
+    },
+    {
+      "Sector": "ENGINEERING & CAPITAL GOODS",
+      "Symbol": "VASCONEQ",
+      "Qty": 100,
+      "Price": 78
+    },
+    {
+      "Sector": "METALS",
+      "Symbol": "VEDL",
+      "Qty": 25,
+      "Price": 400
+    },
+    {
+      "Sector": "HEALTHCARE",
+      "Symbol": "WOCKPHARMA",
+      "Qty": 25,
+      "Price": 294
+    }
+  ],
+  "ETF-SGB": [
+    {
+      "Cat": "ETF",
+      "Symbol": "MAHKTECH",
+      "Sector": "INT. TECH",
+      "Qty": 3000,
+      "Price": 24.28,
+      "Invested": 72840
+    },
+    {
+      "Cat": "ETF",
+      "Symbol": "SILVERBEES",
+      "Sector": "ETF",
+      "Qty": 445,
+      "Price": 173.57,
+      "Invested": 77238.65
+    },
+    {
+      "Cat": "RI",
+      "Symbol": "INDIGRID",
+      "Sector": "FINANCIAL SERVICES",
+      "Qty": 45,
+      "Price": 169.23,
+      "Invested": 7615.35
+    },
+    {
+      "Cat": "DF",
+      "Symbol": "MFL091126D",
+      "Sector": "DEBT",
+      "Qty": 30,
+      "Price": 1000,
+      "Invested": 30000
+    },
+    {
+      "Cat": "RI",
+      "Symbol": "IRBINVIT",
+      "Sector": "REAL ESTATE",
+      "Qty": 100,
+      "Price": 61.29,
+      "Invested": 6129
+    },
+    {
+      "Cat": "RI",
+      "Symbol": "EMBASSY",
+      "Sector": "REAL ESTATE",
+      "Qty": 110,
+      "Price": 421.05,
+      "Invested": 46315.5
+    },
+    {
+      "Cat": "ETF",
+      "Symbol": "GOLDBEES",
+      "Sector": "ETF",
+      "Qty": 575,
+      "Price": 107.58,
+      "Invested": 61858.5
+    },
+    {
+      "Cat": "ETF",
+      "Symbol": "NIFTYBEES",
+      "Sector": "ETF",
+      "Qty": 50,
+      "Price": 235.184,
+      "Invested": 11759.2
+    },
+    {
+      "Cat": "SGB",
+      "Symbol": "SGBAUG28V",
+      "Sector": "SGB",
+      "Qty": 4,
+      "Price": 12049,
+      "Invested": 48196
+    },
+    {
+      "Cat": "ETF",
+      "Symbol": "MAFANG",
+      "Sector": "INT. TECH",
+      "Qty": 405,
+      "Price": 186.87,
+      "Invested": 75682.35
+    },
+    {
+      "Cat": "SGB",
+      "Symbol": "SGBJAN29IX",
+      "Sector": "SGB",
+      "Qty": 6,
+      "Price": 4866.6667,
+      "Invested": 29200.0002
+    }
+  ],
+  "MF": [
+    {
+      "Symbol": "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN",
+      "Sector": "FLEXI CAP",
+      "Qty": 1476.436,
+      "Price": 92.1092,
+      "Invested": 135993.338811
+    },
+    {
+      "Symbol": "UTI NIFTY 50 INDEX FUND - DIRECT PLAN",
+      "Sector": "INDEX",
+      "Qty": 518.61,
+      "Price": 158.11,
+      "Invested": 69996.419174
+    },
+    {
+      "Symbol": "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN",
+      "Sector": "SMALL CAP",
+      "Qty": 798.256,
+      "Price": 187.9007,
+      "Invested": 149992.861179
+    },
+    {
+      "Symbol": "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN",
+      "Sector": "MIDCAP",
+      "Qty": 2055.935,
+      "Price": 112.59,
+      "Invested": 223488.885671
+    },
+    {
+      "Symbol": "SBI ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 155.113,
+      "Price": 470.598,
+      "Invested": 72995.867574
+    },
+    {
+      "Symbol": "SBI CONTRA FUND - DIRECT PLAN",
+      "Sector": "CONTRA",
+      "Qty": 120.609,
+      "Price": 414.5407,
+      "Invested": 49997.339286
+    },
+    {
+      "Symbol": "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 259.61,
+      "Price": 181.0326,
+      "Invested": 46997.873286
+    },
+    {
+      "Symbol": "SBI ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 356.838,
+      "Price": 459.5673,
+      "Invested": 163991.076197
+    },
+    {
+      "Symbol": "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN",
+      "Sector": "SMALL CAP",
+      "Qty": 828.531,
+      "Price": 187.0689,
+      "Invested": 154992.382786
+    },
+    {
+      "Symbol": "CANARA ROBECO ELSS - TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 183.432,
+      "Price": 139.0085,
+      "Invested": 25498.607172
+    },
+    {
+      "Symbol": "QUANT ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 251.284,
+      "Price": 401.9175,
+      "Invested": 100995.43707
+    },
+    {
+      "Symbol": "KOTAK ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 903.912,
+      "Price": 122.7936,
+      "Invested": 110994.608563
+    },
+    {
+      "Symbol": "AXIS ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 413.625,
+      "Price": 48.3525,
+      "Invested": 19999.802812
+    },
+    {
+      "Symbol": "QUANT ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 225.991,
+      "Price": 342.9177,
+      "Invested": 77496.313941
+    },
+    {
+      "Symbol": "MIRAE ASSET ELSS TAX SAVER FUND - DIRECT PLAN",
+      "Sector": "ELSS",
+      "Qty": 1745.19,
+      "Price": 28.6491,
+      "Invested": 49998.122829
+    }
+  ],
+  "OTHERS": {
+    "Savings_and_Insurance": [
+      {
+        "Type": "EPF",
+        "Invested": 141678,
+        "Current": 226314,
+        "PnL": 84636,
+        "PnL %": 59.73828
+      },
+      {
+        "Type": "PPF",
+        "Invested": 379000,
+        "Current": 635172,
+        "PnL": 256172,
+        "PnL %": 67.591557
+      },
+      {
+        "Type": "NPS",
+        "Invested": 133773.8,
+        "Current": 148078.64,
+        "PnL": 14304.84,
+        "PnL %": 10.693305
+      },
+      {
+        "Type": "LIC",
+        "Invested": 117750,
+        "Current": 171950,
+        "PnL": 54200,
+        "PnL %": 46.029724
+      }
+    ],
+    "FD": [
+      {
+        "FD Name": "AU1",
+        "Date": "2026-01-01",
+        "Inv amt": 50000,
+        "Mat Amt": 58137,
+        "Int.": 7.6,
+        "Mat Date": "2028-01-02",
+        "PnL": 8137,
+        "PnL %": 16.27
+      },
+      {
+        "FD Name": "SAX1",
+        "Date": "2026-06-28",
+        "Inv amt": 200000,
+        "Mat Amt": 216682,
+        "Int.": 6.45,
+        "Mat Date": "2027-09-28",
+        "PnL": 16682,
+        "PnL %": 8.34
+      },
+      {
+        "FD Name": "SAX2",
+        "Date": "2026-06-28",
+        "Inv amt": 1000000,
+        "Mat Amt": 1083409,
+        "Int.": 6.45,
+        "Mat Date": "2027-09-28",
+        "PnL": 83409,
+        "PnL %": 8.34
+      },
+      {
+        "FD Name": "SAX3",
+        "Date": "2026-07-31",
+        "Inv amt": 200000,
+        "Mat Amt": 220367,
+        "Int.": 6.5,
+        "Mat Date": "2028-01-21",
+        "PnL": 20367,
+        "PnL %": 10.18
+      },
+      {
+        "FD Name": "AU2",
+        "Date": "2026-04-30",
+        "Inv amt": 50000,
+        "Mat Amt": 53921,
+        "Int.": 7.6,
+        "Mat Date": "2027-05-01",
+        "PnL": 3921,
+        "PnL %": 7.84
+      }
+    ]
+  },
+  "SIP": [
+    {
+      "Name": "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN",
+      "Schedule": "Monthly",
+      "Date": "20th",
+      "Time": null,
+      "Type": "Amount",
+      "Amount": 13000
+    },
+    {
+      "Name": "UTI NIFTY 50 INDEX FUND - DIRECT PLAN",
+      "Schedule": "Monthly",
+      "Date": "20th",
+      "Time": null,
+      "Type": "Amount",
+      "Amount": 12000
+    },
+    {
+      "Name": "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN",
+      "Schedule": "Monthly",
+      "Date": "16th",
+      "Time": null,
+      "Type": "Amount",
+      "Amount": 7000
+    },
+    {
+      "Name": "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN",
+      "Schedule": "Monthly",
+      "Date": "16th",
+      "Time": null,
+      "Type": "Amount",
+      "Amount": 8000
+    },
+    {
+      "Name": "GOLDBEES",
+      "Schedule": "Weekly",
+      "Date": "Mondays",
+      "Time": "1:30PM",
+      "Type": "Amount",
+      "Amount": 1500
+    },
+    {
+      "Name": "SILVERBEES",
+      "Schedule": "Weekly",
+      "Date": "Mondays",
+      "Time": "12:30PM",
+      "Type": "Amount",
+      "Amount": 1500
+    },
+    {
+      "Name": "EMBASSY(REIT)",
+      "Schedule": "Monthly",
+      "Date": "10th",
+      "Time": "12PM",
+      "Type": "Qty",
+      "Amount": 10
+    },
+    {
+      "Name": "INDIGRID(INVIT)",
+      "Schedule": "Monthly",
+      "Date": "10th",
+      "Time": "12:30PM",
+      "Type": "Qty",
+      "Amount": 20
+    },
+    {
+      "Name": "Mirae Asset Hang Seng Tech ETF(MAHKTECH)",
+      "Schedule": "Monthly",
+      "Date": "10th",
+      "Time": "9:45AM",
+      "Type": "Qty",
+      "Amount": 250
+    },
+    {
+      "Name": "Mirae Asset NYSE FANG+ ETF (MAFANG)",
+      "Schedule": "Monthly",
+      "Date": "10th",
+      "Time": "9:45AM",
+      "Type": "Qty",
+      "Amount": 25
+    }
+  ]
+}
