@@ -159,15 +159,10 @@
     {
       "Sector": "ENERGY",
       "Symbol": "HINDPETRO",
-      "Qty": 30,
-      "Price": 178.7
+      "Qty": 75,
+      "Price": 173.88
     },
-    {
-      "Sector": "ENERGY",
-      "Symbol": "HINDPETRO",
-      "Qty": 45,
-      "Price": 170.6667
-    },
+   
     {
       "Sector": "FINANCIAL SERVICES",
       "Symbol": "HUDCO",
@@ -231,15 +226,10 @@
     {
       "Sector": "FMCG",
       "Symbol": "ITC",
-      "Qty": 100,
-      "Price": 325
+      "Qty": 300,
+      "Price": 323.56
     },
-    {
-      "Sector": "FMCG",
-      "Symbol": "ITC",
-      "Qty": 200,
-      "Price": 322.84
-    },
+   
     {
       "Sector": "TOURISM & HOSPITALITY",
       "Symbol": "ITCHOTELS",
@@ -255,15 +245,10 @@
     {
       "Sector": "TELECOM",
       "Symbol": "JPL",
-      "Qty": 12,
+      "Qty": 24,
       "Price": 1119
     },
-    {
-      "Sector": "TELECOM",
-      "Symbol": "JPL",
-      "Qty": 12,
-      "Price": 1119
-    },
+   
     {
       "Sector": "CHEMICALS",
       "Symbol": "KANORICHEM",
@@ -471,15 +456,10 @@
     {
       "Sector": "METALS",
       "Symbol": "TATASTEEL",
-      "Qty": 50,
-      "Price": 155
+      "Qty": 150,
+      "Price": 118.33
     },
-    {
-      "Sector": "METALS",
-      "Symbol": "TATASTEEL",
-      "Qty": 100,
-      "Price": 100
-    },
+  
     {
       "Sector": "AUTOMOBILE",
       "Symbol": "TMCV",
