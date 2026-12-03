@@ -22,61 +22,61 @@ def fmt_inr(num):
         whole = ",".join(groups) + "," + last3
     return f"₹{sign}{whole}.{dec}"
 
+def fmt_pct(num):
+    sign = "+" if num > 0 else ""
+    return f"{sign}{num:.2f}%"
+
 def is_last_weekday_of_month(dt):
     nxt = dt + timedelta(days=1)
-    while nxt.weekday() >= 5:  # skip Sat/Sun
+    while nxt.weekday() >= 5:
         nxt += timedelta(days=1)
     return nxt.month != dt.month
 
 def build_report(data):
     s = data["summary"]
-    rows = [
-        ("Stocks:", s["stocks"]),
-        ("Mutual Funds:", s["mf"]),
-        ("ETFs/SGBs/REITs/INVITs:", s["etf_sgb"]),
-        ("NPS/EPF/PPF:", s["nps_epf_ppf"]),
-        ("Other (LIC + FDs):", s["other"]),
-    ]
     tot = s["total"]
-
-    line = "-" * 97
-    out = [
-        line,
-        f"{'Type':<24} {'Invested':<14} {'Current':<14} {'PnL':<14} {'PnL%':<7} {'Today PnL':<12} {'Today%'}",
-        line,
+    rows = [
+        ("Stocks", "Stocks", s["stocks"]),
+        ("Mutual Funds", "Mutual Funds", s["mf"]),
+        ("ETFs/SGBs/REITs/INVITs", "ETFs/SGBs", s["etf_sgb"]),
+        ("NPS/EPF/PPF", "NPS/EPF/PPF", s["nps_epf_ppf"]),
+        ("Other (LIC + FDs)", "Other (LIC)", s["other"]),
     ]
-    for label, b in rows:
-        out.append(
-            f"{label:<24} {fmt_inr(b['invested']):<14} {fmt_inr(b['current']):<14} "
-            f"{fmt_inr(b['pnl']):<14} {b['pnl_pct']:.2f}%  {fmt_inr(b['today_pnl']):<12} {b['today_pnl_pct']:.2f}%"
-        )
-    out.extend([
-        line,
-        f"{'Total:':<24} {fmt_inr(tot['invested']):<14} {fmt_inr(tot['current']):<14} "
-        f"{fmt_inr(tot['pnl']):<14} {tot['pnl_pct']:.2f}%  {fmt_inr(tot['today_pnl']):<12} {tot['today_pnl_pct']:.2f}%",
-        line,
-    ])
+
+    sep = "=" * 38
+    dash = "-" * 38
+
+    out = [
+        "📊 VRIDHI PORTFOLIO REPORT",
+        sep,
+        "TOTAL PORTFOLIO",
+        f"  Invested : {fmt_inr(tot['invested'])}",
+        f"  Current  : {fmt_inr(tot['current'])}",
+        f"  PnL      : {fmt_inr(tot['pnl'])} ({fmt_pct(tot['pnl_pct'])})",
+        f"  Today    : {fmt_inr(tot['today_pnl'])} ({fmt_pct(tot['today_pnl_pct'])})",
+        sep,
+    ]
+
+    for idx, (label, _, b) in enumerate(rows, 1):
+        out.extend([
+            "",
+            f"{idx}. {label}",
+            f"   Invested : {fmt_inr(b['invested'])}",
+            f"   Current  : {fmt_inr(b['current'])}",
+            f"   PnL      : {fmt_inr(b['pnl'])} ({fmt_pct(b['pnl_pct'])})",
+            f"   Today    : {fmt_inr(b['today_pnl'])} ({fmt_pct(b['today_pnl_pct'])})",
+        ])
 
     ist = timezone(timedelta(hours=5, minutes=30))
     now = datetime.now(ist)
     if now.weekday() == 4 or is_last_weekday_of_month(now):
-        aline = "-" * 80
-        out.extend([
-            "",
-            aline,
-            f"{'Asset Allocation':<24} {'Invested':<14} {'Inv%':<8} {'Current':<14} {'Cur%'}",
-            aline,
-        ])
-        for label, b in rows:
+        out.extend(["", dash, "ASSET ALLOCATION"])
+        for _, short_label, b in rows:
             inv_p = (b["invested"] / tot["invested"] * 100) if tot["invested"] else 0
             cur_p = (b["current"] / tot["current"] * 100) if tot["current"] else 0
-            out.append(
-                f"{label:<24} {fmt_inr(b['invested']):<14} {inv_p:.2f}%   "
-                f"{fmt_inr(b['current']):<14} {cur_p:.2f}%"
-            )
-        out.append(aline)
+            out.append(f"  {short_label:<12} : {cur_p:5.2f}% (Inv: {inv_p:5.2f}%)")
 
-    out.append(f"Updated at: {data['updated_at']}")
+    out.extend([dash, f"Updated: {data['updated_at']}"])
     return "<pre>" + "\n".join(out) + "</pre>"
 
 def main():
@@ -85,7 +85,11 @@ def main():
 
     msg = build_report(data)
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
-    res = requests.post(url, json={"chat_id": CHAT_ID, "text": msg, "parse_mode": "HTML"}, timeout=15)
+    res = requests.post(
+        url,
+        json={"chat_id": CHAT_ID, "text": msg, "parse_mode": "HTML"},
+        timeout=15,
+    )
     res.raise_for_status()
     print("Telegram message sent successfully.")
 
