@@ -2,7 +2,7 @@ name: Vridhi Telegram Report
 
 on:
   schedule:
-    - cron: "30 15 * * 1-5" # 9:00 PM IST, Mon-Fri
+    - cron: "55 15 * * 1-5" # 9:25 PM IST, Mon-Fri
   workflow_dispatch:        # Allows manual test runs from the Actions tab
 
 jobs:
@@ -18,7 +18,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests yfinance pillow
+        run: pip install requests yfinance
 
       - name: Update prices
         run: python update_prices.py
