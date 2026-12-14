@@ -1,0 +1,30 @@
+name: Nidhi Morning Portfolio Report
+
+on:
+  schedule:
+    # 03:00 UTC = 08:30 AM IST, Monday to Friday
+    - cron: "0 3 * * 1-5"
+  workflow_dispatch: # Allows manual test runs from the GitHub Actions tab
+
+jobs:
+  send-nidhi-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements_nidhi.txt
+
+      - name: Generate and send Nidhi report
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_MODEL: "gemini-4-hydrogen"
+        run: python nidhi_report.py
