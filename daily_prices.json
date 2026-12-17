@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-17 01:30 IST",
+  "updated_at": "2026-12-17 22:20 IST",
   "summary": {
     "stocks": {
       "invested": 1385181.36,
-      "current": 1844008.67,
-      "pnl": 458827.31,
-      "pnl_pct": 33.12,
-      "today_pnl": -5641.64,
-      "today_pnl_pct": -0.31
+      "current": 1827921.23,
+      "pnl": 442739.87,
+      "pnl_pct": 31.96,
+      "today_pnl": -1407.03,
+      "today_pnl_pct": -0.08
     },
     "mf": {
       "invested": 1453428.94,
-      "current": 1748889.3,
-      "pnl": 295460.36,
-      "pnl_pct": 20.33,
-      "today_pnl": -559.47,
-      "today_pnl_pct": -0.03
+      "current": 1737016.2,
+      "pnl": 283587.26,
+      "pnl_pct": 19.51,
+      "today_pnl": -11873.1,
+      "today_pnl_pct": -0.68
     },
     "etf_sgb": {
       "invested": 466834.55,
-      "current": 505341.0,
-      "pnl": 38506.45,
-      "pnl_pct": 8.25,
-      "today_pnl": -3791.95,
-      "today_pnl_pct": -0.74
+      "current": 503231.05,
+      "pnl": 36396.5,
+      "pnl_pct": 7.8,
+      "today_pnl": 1436.2,
+      "today_pnl_pct": 0.29
     },
     "nps_epf_ppf": {
       "invested": 654451.8,
@@ -43,397 +43,397 @@
     },
     "total": {
       "invested": 4577646.65,
-      "current": 5828860.61,
-      "pnl": 1251213.96,
-      "pnl_pct": 27.33,
-      "today_pnl": -9993.06,
-      "today_pnl_pct": -0.17
+      "current": 5798790.12,
+      "pnl": 1221143.47,
+      "pnl_pct": 26.68,
+      "today_pnl": -11843.93,
+      "today_pnl_pct": -0.2
     }
   },
   "quotes": {
     "stocks": {
       "ACC": {
-        "ltp": 1153.699951171875,
-        "prev_close": 1171.5
+        "ltp": 1110.0,
+        "prev_close": 1113.5999755859375
       },
       "ASHOKLEY": {
-        "ltp": 151.80999755859375,
-        "prev_close": 150.92999267578125
+        "ltp": 147.67999267578125,
+        "prev_close": 149.35000610351562
       },
       "ASIANPAINT": {
-        "ltp": 2611.199951171875,
-        "prev_close": 2628.699951171875
+        "ltp": 2559.39990234375,
+        "prev_close": 2583.300048828125
       },
       "BAJAJHIND": {
-        "ltp": 17.059999465942383,
-        "prev_close": 17.270000457763672
+        "ltp": 16.6200008392334,
+        "prev_close": 16.75
       },
       "BAJFINANCE": {
-        "ltp": 1094.699951171875,
-        "prev_close": 1103.5
+        "ltp": 1072.5999755859375,
+        "prev_close": 1079.199951171875
       },
       "BALRAMCHIN": {
-        "ltp": 661.1500244140625,
-        "prev_close": 694.7999877929688
+        "ltp": 654.4500122070312,
+        "prev_close": 649.0
       },
       "BANDHANBNK": {
-        "ltp": 154.60000610351562,
-        "prev_close": 157.7100067138672
+        "ltp": 152.64999389648438,
+        "prev_close": 151.05999755859375
       },
       "BASML": {
-        "ltp": 22.040000915527344,
-        "prev_close": 22.139999389648438
+        "ltp": 22.049999237060547,
+        "prev_close": 21.75
       },
       "BEL": {
-        "ltp": 426.8999938964844,
-        "prev_close": 424.3999938964844
+        "ltp": 423.0,
+        "prev_close": 423.20001220703125
       },
       "BEML": {
-        "ltp": 2370.800048828125,
-        "prev_close": 2289.10009765625
+        "ltp": 2312.699951171875,
+        "prev_close": 2346.39990234375
       },
       "BHARTIARTL": {
-        "ltp": 2021.199951171875,
-        "prev_close": 2016.300048828125
+        "ltp": 2038.0,
+        "prev_close": 2020.800048828125
       },
       "BHEL": {
-        "ltp": 433.79998779296875,
-        "prev_close": 428.8999938964844
+        "ltp": 455.70001220703125,
+        "prev_close": 447.04998779296875
       },
       "BIOCON": {
-        "ltp": 421.0,
-        "prev_close": 411.0
+        "ltp": 430.0,
+        "prev_close": 422.25
       },
       "BSE": {
-        "ltp": 4060.0,
-        "prev_close": 4119.0
+        "ltp": 3953.0,
+        "prev_close": 4038.0
       },
       "CANBK": {
-        "ltp": 129.74000549316406,
-        "prev_close": 131.1300048828125
+        "ltp": 125.4000015258789,
+        "prev_close": 126.01000213623047
       },
       "CASTROLIND": {
-        "ltp": 190.85000610351562,
-        "prev_close": 192.17999267578125
+        "ltp": 190.8800048828125,
+        "prev_close": 192.1300048828125
       },
       "CDSL": {
-        "ltp": 1418.0,
-        "prev_close": 1426.9000244140625
+        "ltp": 1416.0,
+        "prev_close": 1401.199951171875
       },
       "CMSINFO": {
-        "ltp": 204.4600067138672,
-        "prev_close": 207.1699981689453
+        "ltp": 199.77999877929688,
+        "prev_close": 205.1300048828125
       },
       "EMAMILTD": {
-        "ltp": 406.70001220703125,
-        "prev_close": 406.25
+        "ltp": 404.79998779296875,
+        "prev_close": 410.3999938964844
       },
       "EPIGRAL": {
-        "ltp": 1013.2000122070312,
-        "prev_close": 972.4500122070312
+        "ltp": 999.5999755859375,
+        "prev_close": 1010.4000244140625
       },
       "ESCORTS": {
-        "ltp": 2470.39990234375,
-        "prev_close": 2516.39990234375
+        "ltp": 2445.0,
+        "prev_close": 2470.0
       },
       "FINPIPE": {
-        "ltp": 138.41000366210938,
-        "prev_close": 140.02000427246094
+        "ltp": 137.8699951171875,
+        "prev_close": 138.80999755859375
       },
       "GAEL": {
-        "ltp": 131.47000122070312,
-        "prev_close": 131.25
+        "ltp": 128.97000122070312,
+        "prev_close": 129.1699981689453
       },
       "GMRAIRPORT": {
-        "ltp": 93.8499984741211,
-        "prev_close": 92.93000030517578
+        "ltp": 92.9000015258789,
+        "prev_close": 93.5999984741211
       },
       "HCLTECH": {
-        "ltp": 1528.800048828125,
-        "prev_close": 1521.0
+        "ltp": 1433.5,
+        "prev_close": 1462.0
       },
       "HDFCBANK": {
-        "ltp": 874.2000122070312,
-        "prev_close": 875.0
+        "ltp": 877.5,
+        "prev_close": 879.0
       },
       "HINDPETRO": {
-        "ltp": 394.45001220703125,
-        "prev_close": 389.95001220703125
+        "ltp": 390.75,
+        "prev_close": 390.5
       },
       "HUDCO": {
-        "ltp": 153.57000732421875,
-        "prev_close": 150.3300018310547
+        "ltp": 149.49000549316406,
+        "prev_close": 150.82000732421875
       },
       "IDFCFIRSTB": {
-        "ltp": 82.19999694824219,
-        "prev_close": 83.44000244140625
+        "ltp": 82.69999694824219,
+        "prev_close": 80.3499984741211
       },
       "IEX": {
-        "ltp": 109.44000244140625,
-        "prev_close": 109.31999969482422
+        "ltp": 109.1500015258789,
+        "prev_close": 111.5
       },
       "INDUSINDBK": {
-        "ltp": 963.7000122070312,
-        "prev_close": 986.0
+        "ltp": 985.7000122070312,
+        "prev_close": 981.8499755859375
       },
       "INDUSTOWER": {
-        "ltp": 381.1499938964844,
-        "prev_close": 377.3999938964844
+        "ltp": 375.8999938964844,
+        "prev_close": 377.0
       },
       "INFY": {
-        "ltp": 1164.0999755859375,
-        "prev_close": 1189.199951171875
+        "ltp": 1095.199951171875,
+        "prev_close": 1127.800048828125
       },
       "IOB": {
-        "ltp": 30.239999771118164,
-        "prev_close": 30.799999237060547
+        "ltp": 29.43000030517578,
+        "prev_close": 29.709999084472656
       },
       "IOC": {
-        "ltp": 146.0500030517578,
-        "prev_close": 145.97999572753906
+        "ltp": 142.4199981689453,
+        "prev_close": 142.94000244140625
       },
       "IRCTC": {
-        "ltp": 442.04998779296875,
+        "ltp": 436.5,
         "prev_close": 438.8999938964844
       },
       "IRFC": {
-        "ltp": 78.06999969482422,
-        "prev_close": 78.5
+        "ltp": 77.4000015258789,
+        "prev_close": 76.94999694824219
       },
       "ITC": {
-        "ltp": 299.1000061035156,
-        "prev_close": 300.6000061035156
+        "ltp": 304.3999938964844,
+        "prev_close": 298.70001220703125
       },
       "ITCHOTELS": {
-        "ltp": 201.1699981689453,
-        "prev_close": 202.8300018310547
+        "ltp": 204.86000061035156,
+        "prev_close": 201.5399932861328
       },
       "J&KBANK": {
-        "ltp": 142.55999755859375,
-        "prev_close": 142.24000549316406
+        "ltp": 141.8699951171875,
+        "prev_close": 147.22999572753906
       },
       "JPL": {
-        "ltp": 1379.4000244140625,
-        "prev_close": 1387.699951171875
+        "ltp": 1364.699951171875,
+        "prev_close": 1362.0999755859375
       },
       "KANORICHEM": {
-        "ltp": 144.88999938964844,
-        "prev_close": 148.1699981689453
+        "ltp": 142.42999267578125,
+        "prev_close": 145.33999633789062
       },
       "KANSAINER": {
-        "ltp": 193.22999572753906,
-        "prev_close": 188.9499969482422
+        "ltp": 192.49000549316406,
+        "prev_close": 193.17999267578125
       },
       "KTKBANK": {
-        "ltp": 312.3999938964844,
-        "prev_close": 308.54998779296875
+        "ltp": 302.8999938964844,
+        "prev_close": 299.54998779296875
       },
       "LICHSGFIN": {
-        "ltp": 565.8499755859375,
-        "prev_close": 568.0499877929688
+        "ltp": 557.25,
+        "prev_close": 561.7999877929688
       },
       "LICI": {
-        "ltp": 416.25,
-        "prev_close": 412.0
+        "ltp": 413.8999938964844,
+        "prev_close": 414.0
       },
       "LTF": {
-        "ltp": 267.1499938964844,
-        "prev_close": 269.0
+        "ltp": 263.45001220703125,
+        "prev_close": 265.6000061035156
       },
       "MAHABANK": {
-        "ltp": 104.26000213623047,
-        "prev_close": 103.9800033569336
+        "ltp": 93.55999755859375,
+        "prev_close": 94.8499984741211
       },
       "MAZDOCK": {
-        "ltp": 1902.800048828125,
-        "prev_close": 1902.300048828125
+        "ltp": 1865.0,
+        "prev_close": 1873.800048828125
       },
       "METROPOLIS": {
-        "ltp": 621.9000244140625,
-        "prev_close": 617.4000244140625
+        "ltp": 622.0999755859375,
+        "prev_close": 623.4500122070312
       },
       "MOREPENLAB": {
-        "ltp": 80.44000244140625,
-        "prev_close": 78.87999725341797
+        "ltp": 79.66000366210938,
+        "prev_close": 79.3499984741211
       },
       "MUNJALSHOW": {
-        "ltp": 121.26000213623047,
-        "prev_close": 120.69999694824219
+        "ltp": 120.5999984741211,
+        "prev_close": 121.56999969482422
       },
       "NATIONALUM": {
-        "ltp": 298.5,
-        "prev_close": 297.75
+        "ltp": 295.04998779296875,
+        "prev_close": 292.8999938964844
       },
       "NBCC": {
-        "ltp": 73.81999969482422,
-        "prev_close": 74.11000061035156
+        "ltp": 72.80000305175781,
+        "prev_close": 72.62999725341797
       },
       "NIACL": {
-        "ltp": 139.1699981689453,
-        "prev_close": 143.41000366210938
+        "ltp": 139.58999633789062,
+        "prev_close": 138.86000061035156
       },
       "NIITLTD": {
-        "ltp": 73.19999694824219,
-        "prev_close": 74.11000061035156
+        "ltp": 71.31999969482422,
+        "prev_close": 72.25
       },
       "NMDC": {
-        "ltp": 66.05000305175781,
-        "prev_close": 66.18000030517578
+        "ltp": 65.80999755859375,
+        "prev_close": 65.8499984741211
       },
       "NYKAA": {
-        "ltp": 376.79998779296875,
-        "prev_close": 369.8999938964844
+        "ltp": 379.1000061035156,
+        "prev_close": 376.1000061035156
       },
       "PATANJALI": {
-        "ltp": 329.5,
-        "prev_close": 353.95001220703125
+        "ltp": 313.0,
+        "prev_close": 330.0
       },
       "PAYTM": {
-        "ltp": 1649.0,
-        "prev_close": 1653.5
+        "ltp": 1660.800048828125,
+        "prev_close": 1650.4000244140625
       },
       "PGHH": {
-        "ltp": 6764.5,
-        "prev_close": 6859.5
+        "ltp": 6855.5,
+        "prev_close": 6799.5
       },
       "PNB": {
-        "ltp": 145.14999389648438,
-        "prev_close": 144.88999938964844
+        "ltp": 143.86000061035156,
+        "prev_close": 143.10000610351562
       },
       "PRAJIND": {
         "ltp": 240.49000549316406,
-        "prev_close": 240.0
+        "prev_close": 235.2899932861328
       },
       "PVRINOX": {
-        "ltp": 1672.800048828125,
-        "prev_close": 1689.5999755859375
+        "ltp": 1740.0999755859375,
+        "prev_close": 1721.9000244140625
       },
       "RADICO": {
-        "ltp": 4400.0,
-        "prev_close": 4605.0
+        "ltp": 4422.39990234375,
+        "prev_close": 4395.0
       },
       "RECLTD": {
-        "ltp": 284.75,
-        "prev_close": 285.95001220703125
+        "ltp": 280.8999938964844,
+        "prev_close": 282.0
       },
       "RPSGVENT": {
-        "ltp": 860.25,
-        "prev_close": 852.6500244140625
+        "ltp": 866.7999877929688,
+        "prev_close": 853.2000122070312
       },
       "SAIL": {
-        "ltp": 155.99000549316406,
-        "prev_close": 155.9499969482422
+        "ltp": 153.9499969482422,
+        "prev_close": 154.49000549316406
       },
       "SAMMAANCAP": {
-        "ltp": 130.5399932861328,
-        "prev_close": 130.74000549316406
+        "ltp": 127.16000366210938,
+        "prev_close": 128.55999755859375
       },
       "SBICARD": {
-        "ltp": 561.0,
-        "prev_close": 560.5
+        "ltp": 560.0,
+        "prev_close": 553.4500122070312
       },
       "SBIN": {
-        "ltp": 1119.4000244140625,
-        "prev_close": 1127.0999755859375
+        "ltp": 1082.800048828125,
+        "prev_close": 1074.0
       },
       "SOUTHBANK": {
-        "ltp": 56.400001525878906,
-        "prev_close": 55.27000045776367
+        "ltp": 55.220001220703125,
+        "prev_close": 55.52000045776367
       },
       "STARCEMENT": {
-        "ltp": 160.33999633789062,
-        "prev_close": 159.97000122070312
+        "ltp": 156.14999389648438,
+        "prev_close": 156.13999938964844
       },
       "STARHEALTH": {
-        "ltp": 614.4000244140625,
-        "prev_close": 614.6500244140625
+        "ltp": 617.2000122070312,
+        "prev_close": 613.5
       },
       "TATACHEM": {
-        "ltp": 672.0999755859375,
-        "prev_close": 704.9500122070312
+        "ltp": 661.0999755859375,
+        "prev_close": 670.1500244140625
       },
       "TATASTEEL": {
-        "ltp": 160.0,
-        "prev_close": 161.0
+        "ltp": 162.11000061035156,
+        "prev_close": 162.25999450683594
       },
       "TMCV": {
-        "ltp": 410.29998779296875,
-        "prev_close": 413.0
+        "ltp": 419.6499938964844,
+        "prev_close": 413.79998779296875
       },
       "TMPV": {
-        "ltp": 261.6000061035156,
-        "prev_close": 262.79998779296875
+        "ltp": 254.0,
+        "prev_close": 257.45001220703125
       },
       "UCOBANK": {
-        "ltp": 23.6200008392334,
-        "prev_close": 23.889999389648438
+        "ltp": 23.139999389648438,
+        "prev_close": 23.350000381469727
       },
       "UFO": {
-        "ltp": 62.04999923706055,
-        "prev_close": 61.18000030517578
+        "ltp": 62.16999816894531,
+        "prev_close": 62.279998779296875
       },
       "UJJIVANSFB": {
-        "ltp": 52.25,
-        "prev_close": 52.040000915527344
+        "ltp": 52.09000015258789,
+        "prev_close": 51.15999984741211
       },
       "ULTRACEMCO": {
-        "ltp": 12113.0,
-        "prev_close": 12220.0
+        "ltp": 12050.0,
+        "prev_close": 11990.0
       },
       "VASCONEQ": {
-        "ltp": 30.899999618530273,
-        "prev_close": 31.399999618530273
+        "ltp": 30.829999923706055,
+        "prev_close": 30.6299991607666
       },
       "VEDL": {
-        "ltp": 230.58999633789062,
-        "prev_close": 234.1699981689453
+        "ltp": 226.36000061035156,
+        "prev_close": 226.77999877929688
       },
       "WOCKPHARMA": {
-        "ltp": 2339.199951171875,
-        "prev_close": 2311.10009765625
+        "ltp": 2247.699951171875,
+        "prev_close": 2252.39990234375
       }
     },
     "etf_sgb": {
       "MAHKTECH": {
-        "ltp": 20.09000015258789,
-        "prev_close": 20.190000534057617
+        "ltp": 19.940000534057617,
+        "prev_close": 19.8700008392334
       },
       "SILVERBEES": {
-        "ltp": 140.61000061035156,
-        "prev_close": 141.52000427246094
+        "ltp": 142.42999267578125,
+        "prev_close": 138.88999938964844
       },
       "INDIGRID": {
-        "ltp": 163.27999877929688,
-        "prev_close": 163.24000549316406
+        "ltp": 162.8300018310547,
+        "prev_close": 163.27999877929688
       },
       "IRBINVIT": {
-        "ltp": 60.25,
-        "prev_close": 60.400001525878906
+        "ltp": 60.310001373291016,
+        "prev_close": 60.25
       },
       "EMBASSY": {
-        "ltp": 429.0299987792969,
-        "prev_close": 429.0299987792969
+        "ltp": 424.70001220703125,
+        "prev_close": 424.70001220703125
       },
       "GOLDBEES": {
-        "ltp": 103.37999725341797,
-        "prev_close": 103.16999816894531
+        "ltp": 103.04000091552734,
+        "prev_close": 102.36000061035156
       },
       "NIFTYBEES": {
-        "ltp": 295.80999755859375,
-        "prev_close": 294.8800048828125
+        "ltp": 292.6199951171875,
+        "prev_close": 293.260009765625
       },
       "MAFANG": {
-        "ltp": 242.25,
-        "prev_close": 244.4199981689453
+        "ltp": 239.22999572753906,
+        "prev_close": 236.47999572753906
       },
       "SGBAUG28V": {
-        "ltp": 12198.84,
-        "prev_close": 12174.06,
+        "ltp": 12158.72,
+        "prev_close": 12078.48,
         "source": "goldbees_proxy"
       },
       "SGBJAN29IX": {
-        "ltp": 12198.84,
-        "prev_close": 12174.06,
+        "ltp": 12158.72,
+        "prev_close": 12078.48,
         "source": "goldbees_proxy"
       },
       "MFL091126D": {
@@ -443,65 +443,65 @@
       }
     },
     "mf": {
-      "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN": {
-        "ltp": 206.1989,
-        "prev_close": 206.4083,
-        "nav_date": "15-12-2026"
-      },
-      "SBI ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 485.5304,
-        "prev_close": 485.7685,
-        "nav_date": "15-12-2026"
-      },
-      "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 205.45,
-        "prev_close": 205.56,
-        "nav_date": "15-12-2026"
-      },
-      "QUANT ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 472.3137,
-        "prev_close": 470.2246,
-        "nav_date": "15-12-2026"
-      },
-      "AXIS ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 119.9049,
-        "prev_close": 119.9309,
-        "nav_date": "15-12-2026"
-      },
-      "KOTAK ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 167.385,
-        "prev_close": 166.949,
-        "nav_date": "15-12-2026"
-      },
-      "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN": {
-        "ltp": 122.1992,
-        "prev_close": 122.49,
-        "nav_date": "15-12-2026"
-      },
-      "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN": {
-        "ltp": 96.5438,
-        "prev_close": 97.0123,
-        "nav_date": "15-12-2026"
-      },
       "UTI NIFTY 50 INDEX FUND - DIRECT PLAN": {
-        "ltp": 182.4576,
-        "prev_close": 182.676,
-        "nav_date": "15-12-2026"
+        "ltp": 180.8088,
+        "prev_close": 182.4576,
+        "nav_date": "16-12-2026"
       },
       "MIRAE ASSET ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 60.644,
-        "prev_close": 60.551,
-        "nav_date": "15-12-2026"
+        "ltp": 60.073,
+        "prev_close": 60.644,
+        "nav_date": "16-12-2026"
       },
-      "CANARA ROBECO ELSS - TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 216.04,
-        "prev_close": 216.12,
-        "nav_date": "15-12-2026"
+      "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN": {
+        "ltp": 121.5988,
+        "prev_close": 122.1992,
+        "nav_date": "16-12-2026"
+      },
+      "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN": {
+        "ltp": 205.1482,
+        "prev_close": 206.1989,
+        "nav_date": "16-12-2026"
+      },
+      "QUANT ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 468.3337,
+        "prev_close": 472.3137,
+        "nav_date": "16-12-2026"
+      },
+      "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN": {
+        "ltp": 95.8963,
+        "prev_close": 96.5438,
+        "nav_date": "16-12-2026"
+      },
+      "SBI ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 482.8901,
+        "prev_close": 485.5304,
+        "nav_date": "16-12-2026"
       },
       "SBI CONTRA FUND - DIRECT PLAN": {
-        "ltp": 425.8374,
-        "prev_close": 427.4424,
-        "nav_date": "15-12-2026"
+        "ltp": 422.9686,
+        "prev_close": 425.8374,
+        "nav_date": "16-12-2026"
+      },
+      "KOTAK ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 165.789,
+        "prev_close": 167.385,
+        "nav_date": "16-12-2026"
+      },
+      "CANARA ROBECO ELSS - TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 214.1,
+        "prev_close": 216.04,
+        "nav_date": "16-12-2026"
+      },
+      "AXIS ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 119.116,
+        "prev_close": 119.9049,
+        "nav_date": "16-12-2026"
+      },
+      "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 203.91,
+        "prev_close": 205.45,
+        "nav_date": "16-12-2026"
       }
     }
   }
