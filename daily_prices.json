@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 23:45 IST",
+  "updated_at": "2026-12-31 04:31 IST",
   "summary": {
     "stocks": {
       "invested": 1385181.36,
-      "current": 1800240.29,
-      "pnl": 415058.92,
-      "pnl_pct": 29.96,
-      "today_pnl": -6404.76,
+      "current": 1800090.29,
+      "pnl": 414908.92,
+      "pnl_pct": 29.95,
+      "today_pnl": -6404.78,
       "today_pnl_pct": -0.35
     },
     "mf": {
@@ -19,11 +19,11 @@
     },
     "etf_sgb": {
       "invested": 466834.55,
-      "current": 491317.0,
-      "pnl": 24482.44,
+      "current": 491273.89,
+      "pnl": 24439.34,
       "pnl_pct": 5.24,
-      "today_pnl": -1955.16,
-      "today_pnl_pct": -0.4
+      "today_pnl": -2136.51,
+      "today_pnl_pct": -0.43
     },
     "nps_epf_ppf": {
       "invested": 654451.8,
@@ -43,10 +43,10 @@
     },
     "total": {
       "invested": 4577646.65,
-      "current": 5743257.44,
-      "pnl": 1165610.79,
+      "current": 5743064.33,
+      "pnl": 1165417.68,
       "pnl_pct": 25.46,
-      "today_pnl": -21080.65,
+      "today_pnl": -21262.02,
       "today_pnl_pct": -0.37
     }
   },
@@ -189,8 +189,8 @@
         "prev_close": 27.889999389648438
       },
       "IOC": {
-        "ltp": 147.0,
-        "prev_close": 146.97999572753906
+        "ltp": 144.0,
+        "prev_close": 143.98040771484375
       },
       "IRCTC": {
         "ltp": 426.6499938964844,
@@ -403,16 +403,16 @@
         "prev_close": 139.22000122070312
       },
       "INDIGRID": {
-        "ltp": 163.6199951171875,
-        "prev_close": 163.92999267578125
+        "ltp": 163.27999877929688,
+        "prev_close": 163.6199951171875
       },
       "IRBINVIT": {
-        "ltp": 61.189998626708984,
-        "prev_close": 60.02000045776367
+        "ltp": 60.560001373291016,
+        "prev_close": 61.189998626708984
       },
       "EMBASSY": {
-        "ltp": 424.2900085449219,
-        "prev_close": 424.2900085449219
+        "ltp": 424.6099853515625,
+        "prev_close": 424.6099853515625
       },
       "GOLDBEES": {
         "ltp": 102.5199966430664,
@@ -443,19 +443,14 @@
       }
     },
     "mf": {
-      "UTI NIFTY 50 INDEX FUND - DIRECT PLAN": {
-        "ltp": 178.0805,
-        "prev_close": 179.8114,
+      "SBI ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 475.3342,
+        "prev_close": 479.5396,
         "nav_date": "24-12-2026"
       },
-      "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN": {
-        "ltp": 120.2378,
-        "prev_close": 121.5489,
-        "nav_date": "24-12-2026"
-      },
-      "SBI CONTRA FUND - DIRECT PLAN": {
-        "ltp": 417.5998,
-        "prev_close": 420.2557,
+      "AXIS ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 118.0638,
+        "prev_close": 119.0722,
         "nav_date": "24-12-2026"
       },
       "KOTAK ELSS TAX SAVER FUND - DIRECT PLAN": {
@@ -463,14 +458,9 @@
         "prev_close": 165.052,
         "nav_date": "24-12-2026"
       },
-      "MIRAE ASSET ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 59.313,
-        "prev_close": 59.681,
-        "nav_date": "24-12-2026"
-      },
-      "QUANT ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 465.3142,
-        "prev_close": 466.8355,
+      "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 202.16,
+        "prev_close": 203.45,
         "nav_date": "24-12-2026"
       },
       "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN": {
@@ -478,19 +468,14 @@
         "prev_close": 96.3245,
         "nav_date": "24-12-2026"
       },
-      "SBI ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 475.3342,
-        "prev_close": 479.5396,
+      "SBI CONTRA FUND - DIRECT PLAN": {
+        "ltp": 417.5998,
+        "prev_close": 420.2557,
         "nav_date": "24-12-2026"
       },
-      "BANK OF INDIA ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 202.16,
-        "prev_close": 203.45,
-        "nav_date": "24-12-2026"
-      },
-      "AXIS ELSS TAX SAVER FUND - DIRECT PLAN": {
-        "ltp": 118.0638,
-        "prev_close": 119.0722,
+      "MIRAE ASSET ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 59.313,
+        "prev_close": 59.681,
         "nav_date": "24-12-2026"
       },
       "NIPPON INDIA SMALL CAP FUND - DIRECT PLAN": {
@@ -501,6 +486,21 @@
       "CANARA ROBECO ELSS - TAX SAVER FUND - DIRECT PLAN": {
         "ltp": 211.14,
         "prev_close": 213.08,
+        "nav_date": "24-12-2026"
+      },
+      "QUANT ELSS TAX SAVER FUND - DIRECT PLAN": {
+        "ltp": 465.3142,
+        "prev_close": 466.8355,
+        "nav_date": "24-12-2026"
+      },
+      "UTI NIFTY 50 INDEX FUND - DIRECT PLAN": {
+        "ltp": 178.0805,
+        "prev_close": 179.8114,
+        "nav_date": "24-12-2026"
+      },
+      "MOTILAL OSWAL MIDCAP FUND - DIRECT PLAN": {
+        "ltp": 120.2378,
+        "prev_close": 121.5489,
         "nav_date": "24-12-2026"
       }
     }
